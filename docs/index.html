@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CaseDesk Dispute Portal</title>
+<style>
+body{margin:0;background:#101923;color:#e8f5f7;font:1rem/1.55 system-ui,sans-serif}main{max-width:960px;margin:auto;padding:3rem 1.25rem}h1{font-size:clamp(2.2rem,6vw,4.5rem);line-height:1.05;margin:0}a{color:#9be8d9}section{margin-top:3rem}img{display:block;width:100%;border-radius:.65rem;border:1px solid #345865}code{color:#9be8d9}
+</style>
+<main>
+<header><h1>CaseDesk Dispute Portal</h1><p>Follow a duplicate-charge report from synthetic transaction evidence to analyst review.</p>
+<p><a href="https://github.com/gireeshvuyyuru501-design/casedesk-dispute-portal">Source and local setup on GitHub</a></p></header>
+<section><h2>Explain a pending hold</h2><p>When one charge is posted and the other is pending, CaseDesk cites SIM-01 and explains the hold.</p><img src="screenshots/member-a-hold-explained.png" alt="Member A sees a pending authorization explained"></section>
+<section><h2>Route two posted charges for review</h2><p>CaseDesk compares transaction references and drafts a case under SIM-02.</p><img loading="lazy" src="screenshots/member-b-awaiting-review.png" alt="Member B sees the duplicate-charge case awaiting review"></section>
+<section><h2>Review the evidence and audit trail</h2><img loading="lazy" src="screenshots/reviewer-queue-audit-trail.png" alt="Reviewer queue showing both charges, the policy citation and an audit entry"></section>
+<section><h2>Run the portal locally</h2><p>Requires Python 3. Run <code>python portal.py --setup</code> to set demo passwords, then <code>python portal.py</code> to start the local server. This page documents the workflow using fictional data.</p></section>
+</main>
+</html>

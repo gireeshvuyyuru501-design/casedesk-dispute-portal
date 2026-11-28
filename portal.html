@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CaseDesk | Dispute Portal</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101820;color:#edf6fa;font:16px/1.55 system-ui,sans-serif}
+main{max-width:920px;margin:auto;padding:56px 22px}h1{font-size:clamp(2.7rem,8vw,5rem);line-height:1;margin:.3em 0}
+header p,small{color:#a9c0cc}.eyebrow{color:#83e6d1}section,article{border:1px solid #355464;border-radius:14px;background:#192832;padding:22px;margin:16px 0}
+button,input,select{font:inherit;padding:9px 12px;border-radius:7px}button{background:#99e8d7;color:#11241f;border:0;cursor:pointer;margin:4px}
+input,select{background:#111c25;color:inherit;border:1px solid #5b7786;max-width:100%}label{display:block;margin:10px 0}
+ul{padding-left:21px}.status{color:#9ce9d8}#feedback{color:#ffd096}
+</style>
+<main><header><span class="eyebrow">Independent demo · Synthetic data</span><h1>CaseDesk</h1><p>Trace a duplicate-charge report from transaction evidence to a human decision.</p></header>
+<p id="feedback" role="status"></p>
+<section id="signin"><h2>Demo sign-in</h2><form id="login"><label>Account <select name="username"><option>member-a</option><option>member-b</option><option>reviewer</option></select></label>
+<label>Password <input type="password" name="password" autocomplete="current-password" required></label>
+<p><small>Use the password you created for this account during setup.</small></p><button>Sign in</button></form></section>
+<section id="desk" hidden><h2 id="who"></h2><button id="investigate">Investigate a duplicate $84.50 charge</button><button id="logout">Sign out</button>
+<p id="trace"></p><h3>Cases and audit trail</h3><div id="cases"></div></section>
+</main><script src="/portal.js"></script>
+</html>

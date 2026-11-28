@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+cases.sqlite3*
+.env
+.env.*
+.venv/
+
+portal.sqlite3
